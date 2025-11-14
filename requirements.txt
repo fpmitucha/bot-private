@@ -1,0 +1,27 @@
+# Core bot framework
+aiogram==3.14.0
+aiohttp==3.10.10
+
+# Userbot functionality
+Telethon==1.37.0
+
+# Database
+SQLAlchemy==2.0.35
+asyncpg==0.30.0
+alembic==1.14.0
+
+# Payment integration
+yookassa==3.8.0
+
+# Background tasks
+APScheduler==3.10.4
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Security
+cryptography==43.0.3
+
+# Utilities
+python-dateutil==2.9.0
+
